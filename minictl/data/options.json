@@ -579,6 +579,7 @@
   "7": "Torus: the Tonnetz, a chord at each corner",
   "8": "Zipper 24",
   "9": "Arcade wheel",
+  "11": "Joystick harp: a strip of twelve places, a thumbstick, A, B and its click",
   "12": "Piano glide",
   "13": "Drum pads",
   "14": "Celtic knot: the circle of fifths, a chord at each crossing"
@@ -1066,6 +1067,21 @@
   "1": "Climbs the drops, then starts over",
   "2": "Climbs the drops and comes back down",
   "3": "Close and drop 2 in turn"
+ },
+ "397": {
+  "0": "As drawn",
+  "1": "Axes swapped",
+  "2": "Left and right turned round",
+  "3": "Axes swapped, left and right turned round",
+  "4": "Up and down turned round",
+  "5": "Axes swapped, up and down turned round",
+  "6": "Both turned round",
+  "7": "Axes swapped, both turned round"
+ },
+ "399": {
+  "0": "The harp and the chords",
+  "1": "The harp",
+  "2": "The chords"
  },
  "435": {
   "0": "Bits and sample rate",
